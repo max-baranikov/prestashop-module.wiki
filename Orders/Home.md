@@ -1,3 +1,3 @@
-# Welcome to the prestashop-module wiki!
+# Orders home
 
 Here's content
